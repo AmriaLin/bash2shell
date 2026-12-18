@@ -1,0 +1,2 @@
+# bash2shell has no external dependencies.
+# Python standard library only.
